@@ -1,0 +1,11 @@
+Part,Type,Quantity,Unit price (USD),Line total (USD),Link,Vendor,Funding,Notes,Notes & Specifications
+Feetech STS3215-C018 Serial Bus Servo,Part,3,48.99,146.97,https://www.amazon.com/dp/B0FMXVR77Y/?coliid=I6O22MPT39BEH&colid=3D7RR0T29YQA&psc=1&ref_=list_c_wl_lv_ov_lig_dp_it,Amazon,Grant,,"12V, 30 kg-cm stall torque, 360-degree magnetic encoder, TTL serial daisy-chain bus (2 Pack)"
+Waveshare Serial Bus Servo Driver HAT (A),Part,1,12.47,12.47,https://www.amazon.com/dp/B0CTMM4LWK/?coliid=I3TS4KT7RZOE75&colid=3D7RR0T29YQA&psc=1&ref_=list_c_wl_lv_ov_lig_dp_it,Amazon,Grant,,"Integrates ESP32-WROOM-32, 9-25V power input (XT60 / DC barrel jack), and TTL bus headers"
+12V DC Power Supply (5A-10A),Part,1,15.00,15.00,,,Already own,,5.5x2.5mm barrel plug or XT60 adapter (sufficient amperage to handle peak joint loads)
+USB-A to USB-C Data Cable,Part,1,8.00,8.00,,,Already own,,Must support data transfer for flashing firmware and serial telemetry to the ESP32
+25T Metal/Aluminum Servo Horns,Part,1,6.99,6.99,https://www.amazon.com/dp/B09CT7QK6C/?coliid=I3BAS4S30VV3N1&colid=3D7RR0T29YQA&psc=1&ref_=list_c_wl_lv_ov_lig_dp_it,Amazon,Grant,,Round/disc-style 25-tooth horns to prevent stripping under high torque
+Lazy Susan Turntable Bearing,Part,1,15.99,15.99,https://www.amazon.com/dp/B08CSMYXFV/?coliid=I3CTDO3QM0UNLR&colid=3D7RR0T29YQA&psc=1&ref_=list_c_wl_lv_ov_lig_dp_it,Amazon,Grant,,"Heavy-duty metal ball-bearing swivel plate (e.g., 4 in or 6 in) to support base rotation"
+Built-in MacBook Webcam (Phase 1),Part,1,0.00,0.00,,,Already own,,Used for initial Python/OpenCV 3D bounding-box prototyping and software Z-depth scaling
+Shipping,Shipping,1,0.00,0.00,,,Already own,,Free Shipping with Amazon Prime
+Total,,,,205.42,,,,,
+Grant total,,,,182.42,,,,,
