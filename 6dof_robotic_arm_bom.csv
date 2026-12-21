@@ -1,0 +1,11 @@
+Category,Component,Quantity,Est. Unit Price (USD),Est. Total (USD),Notes & Specifications,Vendor Link,Shipping Cost (USD)
+Actuators & Control Electronics,Feetech STS3215-C018 Serial Bus Servo,6,16.0,96.0,"12V, 30 kg-cm stall torque, 360-degree magnetic encoder, TTL serial daisy-chain bus",,
+Actuators & Control Electronics,Waveshare Serial Bus Servo Driver HAT (A),1,19.0,19.0,"Integrates ESP32-WROOM-32, 9-25V power input (XT60 / DC barrel jack), and TTL bus headers",,
+Actuators & Control Electronics,12V DC Power Supply (5A-10A),1,15.0,15.0,5.5x2.5mm barrel plug or XT60 adapter (sufficient amperage to handle peak joint loads),,
+Actuators & Control Electronics,USB-A to USB-C Data Cable,1,8.0,8.0,Must support data transfer for flashing firmware and serial telemetry to the ESP32,,
+Mechanical & Structural Hardware,25T Metal/Aluminum Servo Horns,6,2.0,12.0,Round/disc-style 25-tooth horns to prevent stripping under high torque,,
+Mechanical & Structural Hardware,Lazy Susan Turntable Bearing,1,10.0,10.0,"Heavy-duty metal ball-bearing swivel plate (e.g., 4 in or 6 in) to support base rotation",,
+Mechanical & Structural Hardware,"3D Printing Filament (PLA / PETG, 1 kg spool)",1,20.0,20.0,"For custom Onshape-designed base, links, brackets, and end-effector",,
+Mechanical & Structural Hardware,M3 & M2.5 Metric Fastener Assortment Kit,1,12.0,12.0,"Socket head cap screws, locknuts, and washers for mounting servos, horns, and bearings",,
+Computer Vision & Teleoperation Hardware,Built-in MacBook Webcam (Phase 1),1,0.0,0.0,Used for initial Python/OpenCV 3D bounding-box prototyping and software Z-depth scaling,,
+Computer Vision & Teleoperation Hardware,"Intel RealSense Depth Camera (D435/D415, Phase 2 Upgrade)",1,200.0,200.0,Optional/planned upgrade for hardware infrared Z-axis depth sensing (est. $150-$250),,
